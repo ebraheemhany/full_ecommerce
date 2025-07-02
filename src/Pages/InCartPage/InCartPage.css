@@ -1,0 +1,161 @@
+
+.cart_page {
+width: 60%;
+margin: 60px auto;
+
+}
+.cart_page .cart_container {
+display: flex;
+flex-direction: column;
+
+}
+.cart_page .cart_container .no_prod {
+color: brown;
+font-size: 35px;
+text-align: center;
+}
+.cart_container .order_item {
+margin: 15px 0;
+background-color: white;
+border-radius: 8px;
+box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+overflow: hidden;
+}
+.cart_container .order_item .order_item_parent {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+.cart_container .order_item .order_item_parent .order_item_img {
+width: 20% !important;
+height: 100%;
+
+}
+.cart_container .order_item .order_item_parent .order_item_img img {
+width: auto;
+height: 180px;
+object-fit: cover;
+}
+.cart_page .cart_container .title_remove {
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin: 10px;
+width: 100%;
+}
+.cart_page .cart_container .title_remove h1 {
+font-size: 30px;
+font-weight: 700;
+width: 100% !important;
+}
+.cart_page .cart_container .title_remove svg {
+font-size: 25px;
+cursor: pointer;
+color: brown;
+}
+.cart_page .cart_container h3 {
+font-size: 22px;
+color: rgba(0, 0, 0, 0.788);
+margin: 10px 0 10px 10px;
+width: 100% !important;
+}
+.cart_page .cart_container p {
+font-size: 18px;
+font-weight: 500;
+color: rgba(0, 0, 0, 0.562);
+margin: 10px;
+font-weight: 500;
+}
+.cart_page .cart_container .price_item {
+display: flex;
+align-items: center;
+justify-content: space-between;
+} 
+.cart_page .cart_container .price_item span {
+font-size: 19px;
+font-weight: 600;
+color: rgb(2, 85, 133);
+}
+.cart_page .order_btn {
+width: 100%;
+text-align: center;
+border: none;
+background-color: #11385A;
+cursor: pointer;
+padding: 13px;
+color: white;
+font-size: 22px;
+font-weight: 500;
+border-radius: 8px;
+box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+transition: 0.3s ease-in-out;
+
+}
+.cart_page .order_btn:hover {
+    background-color: #073e6e;
+    box-shadow: none;
+}
+@media(max-width:1100px) {
+.cart_page  {
+width: 80%;
+
+}
+
+
+
+}
+@media(max-width:760px) {
+.cart_page  {
+width: 95%;
+
+}
+.cart_container .order_item .order_item_parent .order_item_img img {
+    height: 120px;
+}
+
+
+}
+@media(max-width:450px) {
+.cart_page .cart_container .title_remove h1 {
+    font-size: 23px;
+}
+.cart_page .cart_container h3 {
+    font-size: 18px;
+}
+.cart_page .cart_container .price_item span,
+.cart_page .cart_container p {
+    font-size: 12px;
+}
+.cart_page .cart_container .title_remove svg {
+    margin-right: 10px !important; 
+}
+.cart_container .order_item .order_item_parent .order_item_img {
+    height: 15%;
+}
+.cart_container .order_item .order_item_parent .order_item_img img {
+    height: 100px;
+}
+.cart_container .order_item {
+    margin: 7px 0;
+}
+}
+@media(max-width:350px) {
+.cart_page .cart_container .title_remove h1 {
+    font-size: 20px !important;
+   margin-left: 15px;
+}
+.cart_page .cart_container h3 {
+    font-size: 16px;
+    margin-left: 25px;
+}
+.cart_page  {
+width: 98%;
+
+}
+}
+
+
+
+
+
+

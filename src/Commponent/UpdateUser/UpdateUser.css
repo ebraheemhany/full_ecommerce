@@ -1,0 +1,120 @@
+/* 
+.update_user {
+width: 100%;
+height: 100vh;
+display: flex;
+
+
+}
+
+ .update_user form {
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+background-color: white;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+padding: 15px;
+width: 800px;
+border-radius: 10px;
+
+
+
+} 
+.update_user form  label {
+padding: 5px 0;
+font-size: 18px;
+font-weight: 600;
+}
+
+.update_user form input {
+padding: 10px;
+border: 1px solid gray;
+border-radius: 5px;
+outline: none;
+}
+ .update_user form input:focus {
+    border: 1px solid rgb(3, 126, 228);
+ }
+ .update_user form input::placeholder {
+    color: rgba(6, 129, 230, 0.699);
+ }
+.update_user form button {
+width: 120px;
+padding: 8px 10px;
+border: none;
+background-color: rgb(20, 160, 241);
+color: white;
+font-size: 18px;
+margin: 10px auto;
+border-radius: 8px;
+cursor: pointer;
+}
+
+
+
+
+
+
+
+
+ */
+
+
+ .update_user {
+   width: 100%;
+   height: 100vh;
+   display: flex;
+   align-items: center;        /* ✅ توسيط عمودي */
+   justify-content: center;    /* ✅ توسيط أفقي */
+   padding: 20px;
+   background-color: #f7f7f7;  /* (اختياري) خلفية رمادية فاتحة */
+ }
+ 
+ .update_user form {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   background-color: white;
+   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+   padding: 20px;
+   width: 100%;
+   max-width: 800px;             /* ✅ بدلاً من width ثابت */
+   border-radius: 10px;
+ }
+ 
+ /* باقي التنسيقات كما هي */
+ 
+ .update_user form label {
+   padding: 5px 0;
+   font-size: 18px;
+   font-weight: 600;
+ }
+ 
+ .update_user form input {
+   padding: 10px;
+   border: 1px solid gray;
+   border-radius: 5px;
+   outline: none;
+ }
+ 
+ .update_user form input:focus {
+   border: 1px solid rgb(3, 126, 228);
+ }
+ 
+ .update_user form input::placeholder {
+   color: rgba(6, 129, 230, 0.699);
+ }
+ 
+ .update_user form button {
+   width: 120px;
+   padding: 8px 10px;
+   border: none;
+   background-color: rgb(20, 160, 241);
+   color: white;
+   font-size: 18px;
+   margin: 10px auto;
+   border-radius: 8px;
+   cursor: pointer;
+ }
+ 

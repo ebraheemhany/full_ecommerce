@@ -1,0 +1,132 @@
+.no {
+
+
+margin: 100px auto 0 auto;
+text-align: center;
+color: red;
+}
+.order_page {
+width:100% ;
+
+margin: 80px 0 ;
+
+}
+.order_page .order_container {
+display: grid;
+grid-template-columns: repeat(2 , 1fr);
+/* column-gap: 15px; */
+gap: 10px;
+}
+.order_page .order_container .order_card {
+background-color: white;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+border-radius: 10px;
+}
+.order_page .order_container .order_card .user_info {
+display: flex;
+flex-direction: column;
+}
+.order_page .order_container .order_card .user_info .name_phone {
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin: 10px;
+
+}
+.order_container .user_info .email_address {
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin: 10px;
+}
+.order_container .order_card .divider {
+width: 95%;
+height: 1px;
+background-color: gray;
+margin: 5px auto;
+}
+.order_container .order_card .order_detalis {
+display: flex;
+align-items: center;
+gap: 15px;
+margin: 10px;
+}
+.order_container .order_card .order_detalis .img_order {
+width: 25%;
+
+}
+.order_container .order_card .order_detalis .img_order img {
+width: 100%;
+height: 120px;
+object-fit: cover;
+}
+.order_container .order_card .order_detalis .order_content {
+width: 75%;
+display: flex;
+flex-direction: column;
+   
+} 
+.order_card .order_detalis .order_content .title_remove {
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+.order_card .order_detalis .order_content .title_remove h2 {
+    font-size: 22px;
+}
+.order_card .order_detalis .order_content .title_remove svg {
+font-size: 23px;
+color: brown;
+cursor: pointer;
+
+}
+.user_info .order_detalis .order_content .catego {
+font-size: 18px;
+font-weight: 500;
+color: rgba(0, 0, 0, 0.664);
+margin: 10px 0;
+}
+.order_card .order_detalis .order_content .order_price {
+display: flex;
+align-items:center ;
+justify-content: space-between;
+margin: 10px 0;
+}
+.order_card .order_detalis .order_content .order_price p {
+font-size: 20px;
+color: black;
+font-weight: 500;
+}
+
+.order_card .order_detalis .order_content .order_price p span {
+color: rgba(49, 49, 49, 0.76);
+font-size: 17;
+
+}
+
+@media(max-width:850px) {
+.order_page .order_container {
+    grid-template-columns: repeat(1 , 1fr);
+}
+.order_page {
+    width: 80%;
+    margin: 80px auto;
+}
+
+
+}
+@media(max-width:450px) {
+   .order_page {
+    width: 98%;
+   } 
+.order_card .order_detalis .order_content .order_price p {
+    font-size: 14px;
+    font-weight: 400;
+}
+.order_card .order_detalis .order_content .order_price p span {
+    font-size: 12px;
+}
+
+}

@@ -1,0 +1,74 @@
+
+.user_detalis {
+width: 50%;
+margin: 50px auto;
+background-color: white;
+box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+border-radius: 10px;
+}
+.user_detalis form {
+display: flex;
+flex-direction: column;
+padding: 15px;
+}
+.user_detalis form input {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    outline: none;
+    
+    box-shadow: rgba(50, 50, 93, 0.103) 0px 20px 40px -12px inset,
+     rgba(0, 0, 0, 0.466) 0px 8px 36px -10px inset;
+
+}
+.user_detalis form input::placeholder {
+      color: rgba(15, 15, 15, 0.856);  
+}
+.user_detalis form input:focus:valid {
+ border-bottom: 3px solid rgba(0, 128, 0, 0.856);   
+}
+.user_detalis form input:focus {
+  border-bottom: 3px solid rgba(184, 126, 2, 0.856);   
+}
+.user_detalis form label {
+    padding: 5px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgb(63, 63, 63);
+}
+.user_detalis form button {
+
+padding: 8px 10px;
+border: none;
+background-color: #11385a;
+color: white;
+font-size: 18px;
+margin: 10px 0;
+border-radius: 8px;
+cursor: pointer;
+
+}
+
+@media(max-width:1150px) {
+  .user_detalis {
+    width: 75%;
+  }
+}
+@media(max-width:660px) {
+  .user_detalis {
+    width: 90%;
+  }
+}
+@media(max-width:400px) {
+  .user_detalis {
+    width: 95%;
+  }
+}
+
+
+
+
+
+
+
+

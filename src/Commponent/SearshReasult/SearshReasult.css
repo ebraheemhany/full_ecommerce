@@ -1,0 +1,58 @@
+
+.product_searsh {
+margin: 50px 0;
+
+}
+.product_searsh .search {
+font-size: 26px;
+font-weight: 600;
+color: rgba(0, 0, 0, 0.774);
+margin: 10px 0px 10px 70px;
+
+}
+.product_searsh .search span {
+color: rgba(0, 102, 255, 0.87);
+font-weight: 700;
+}
+.product_searsh .count {
+font-size: 22px;
+font-weight: 600;
+color: rgba(48, 47, 47, 0.808);
+margin: 10px 0px 10px 70px;
+
+}
+.product_searsh .count span {
+color: rgba(0, 102, 255, 0.87);
+font-weight: 700;
+}
+.product_searsh h1{
+width: 500px !important;
+
+font-size: 33px;
+font-weight: 700;
+
+
+}
+@media(max-width:1000px) {
+
+.product_searsh .count,
+.product_searsh .search {
+   margin: 10px 0px 10px 20px;
+}
+
+}
+@media(max-width : 510px) {
+.product_searsh h1 {
+    width: 350px!important;
+}
+}
+@media(max-width : 470px) {
+.product_searsh .count,
+.product_searsh .search {
+   font-size: 18px;
+}
+.product_searsh h1 {
+    width: 250px!important;
+}
+}
+

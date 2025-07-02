@@ -1,0 +1,55 @@
+
+.add_category {
+  margin-top: 70px;
+}
+.add_category h2 {
+text-align: center;
+margin: 15px 0;
+font-size: 30px;
+font-weight: 600;
+color: #333333;
+}
+
+.add_category form {
+display: flex;
+flex-direction: column;
+width: 90%;
+  position: relative;
+  margin: 20px 0 40px;
+
+}
+.add_category form input {
+  background-color: transparent;
+  border: 0;
+  border-bottom: 2px #080808 solid;
+  display: block;
+  width: 100%;
+  padding: 15px 0;
+  font-size: 18px;
+  color: #000000;
+  margin: 10px 15px;
+
+}
+.add_category form input:focus,
+.add_category form input:valid {
+ outline: 0;
+  border-bottom-color: rgb(134, 43, 0);
+
+
+}
+.add_category form button {
+border: none;
+outline: none;
+margin: 20px 20px;
+background-color: #1c1c1c;
+padding: 7px 0;
+width: 100%;
+color: white;
+font-size: 22px;
+font-weight: 600;
+cursor: pointer;
+border-radius: 5px;
+box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+
+

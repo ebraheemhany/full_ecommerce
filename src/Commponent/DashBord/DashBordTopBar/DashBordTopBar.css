@@ -1,0 +1,42 @@
+.top_bar {
+position: relative;
+width: 100%;
+
+}
+.parent {
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1c1c1c;
+  color: rgba(247, 246, 246, 0.795);
+
+  position: fixed; 
+   top: 0;
+   right: 0;
+
+}
+.parent a {
+text-decoration: none;
+color: rgba(247, 246, 246, 0.795);
+font-size: 20px;
+}
+.parent .top_bar_left {
+    
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 50px;
+}
+.parent .top_bar_left svg {
+font-size: 22px;
+font-weight: 700;
+cursor: pointer;
+color: rgba(247, 246, 246, 0.795);
+margin-top: 10px;
+}
+
+
+
+
+

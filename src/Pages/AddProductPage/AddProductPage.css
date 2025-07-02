@@ -1,0 +1,83 @@
+.add_product {
+margin-top: 70px;
+
+}
+.add_product h2 {
+text-align: center;
+margin: 20px 0;
+font-size: 30px;
+font-weight: 600;
+color: rgba(0, 0, 0, 0.863);
+}
+.add_product form {
+display: flex;
+flex-direction: column;
+margin: 10px;
+
+
+}
+.add_product form h4 {
+font-size: 22px;
+font-weight: 500;
+margin: 0  0 10px 10px;
+
+}
+.add_product form img {
+width:200px ;
+height: 200px;
+object-fit: cover;
+border: 2px dashed #ccc;
+border-radius: 10px;
+cursor: pointer;
+margin: 0  0 20px 10px;
+}
+.add_product form input,
+.add_product form textarea {
+width: 80%;
+padding: 10px;
+border: none;
+border-bottom: 2px solid #ccc;
+margin-bottom: 15px;
+outline: none;
+box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+border-radius: 8px;
+
+}
+.add_product form input:focus, 
+.add_product form input:valid,
+.add_product form textarea:focus,
+.add_product form textarea:valid {
+border-color: black;
+
+}
+.add_product form button {
+border: none;
+outline: none;
+background-color: rgb(3, 3, 3);
+cursor: pointer;
+padding: 10px 15px;
+color: white;
+font-size: 22px;
+font-weight: 600;
+max-width: 250px;
+border-radius: 10px;
+box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
