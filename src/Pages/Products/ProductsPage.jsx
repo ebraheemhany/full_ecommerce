@@ -10,12 +10,13 @@ import { db } from "../Auth/Auth"; // تأكد من المسار الصحيح
 import { deleteDoc, doc } from "firebase/firestore";
 import { Laoding } from "../../Commponent/Loading/Laoding";
 import { Pagination } from "../../Commponent/Pagination/Pagination";
-
+import { useAllProducts } from "../../Commponent/Context/AllProductContext";
+import { SweetAleart } from "../../Commponent/SweetAleart/SweetAleart";
 export const ProductsPage = () => {
-  const [products, setProducts] = useState([]);
-  const [loding, setLoading] = useState(true);
   const [search, setSearch] = useState();
+  const { products, setProducts, loding } = useAllProducts();
 
+  // filter products based on search input
   const filteredData = search
     ? products.filter(
         (item) =>
@@ -24,49 +25,33 @@ export const ProductsPage = () => {
           item.price.toString().includes(search)
       )
     : products;
-
+// handel search input search
   const handelSearsh = (e) => {
     setSearch(e.target.value);
   };
-  console.log(products);
 
-  // to get All products
-  useEffect(() => {
-    const fetchProducts = async () => {
-      try {
-        const querySnapshot = await getDocs(collection(db, "products"));
-        const productList = querySnapshot.docs.map((doc) => ({
-          id: doc.id,
-          ...doc.data(),
-        }));
-        setProducts(productList);
-        setLoading(false);
-      } catch (err) {
-        console.error("Error fetching products:", err);
-      }
-    };
 
-    fetchProducts();
-  }, []);
 
   // remove product
-
   const handelDeleteProduct = async (id) => {
-    const confirm = window.confirm(
-      "Are you sure you want to delete this product?"
-    );
-    if (!confirm) return;
+    const sweetalert = await SweetAleart({
+      title: "Are you sure you want to delete this product?",
+      OK: "Delete",
+      Cancel: "Cancel",
+      icon: "error",
+    });
+    if (!sweetalert) return;
     try {
       // delete element from firebase
       await deleteDoc(doc(db, "products", id));
       //  update state
       setProducts((prev) => prev.filter((item) => item.id !== id));
     } catch (error) {
-      console.log(error);
+      console.error("Error deleting product:", error);
     }
   };
 
-  return !loding ? (
+  return loding ? (
     <div className="all_product">
       <div className="producy_header">
         <h2>All Product Page</h2>

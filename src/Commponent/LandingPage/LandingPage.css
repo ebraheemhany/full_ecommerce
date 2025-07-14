@@ -38,18 +38,18 @@ background-repeat: no-repeat;
   margin-bottom: 30px;
 }
 
-a button {
+.landing_btn {
   background-color: #09283df6;
   color: white;
   padding: 12px 25px;
   border-radius: 30px;
-  /* text-decoration: none; */
+  text-decoration: none;
   font-size: 1rem;
-  /* transition: background 0.3s ease; */
-  /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
+
+
 }
 
-a button:hover {
+.landing_btn:hover {
   background-color: #034786;
 }
 

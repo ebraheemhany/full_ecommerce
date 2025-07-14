@@ -13,7 +13,7 @@ export const LandingPage = () => {
         <h1>Everything you need, just a click away</h1>
         <p>Your favorite store – now online</p>
         <Link to={"/allproduct"}>
-          <button className='.cta_btn'>Shop Now</button>
+          <button className='landing_btn'>Shop Now</button>
         </Link>
       </div>
     </div>

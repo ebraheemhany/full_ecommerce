@@ -9,6 +9,7 @@ import { Laoding } from "../Loading/Laoding";
 import "./ProductDetalis.css";
 import { useUser } from "../Context/Context";
 import { SliderProducts } from "../SliderProducts/SliderProducts";
+import { SweetAleart } from "../SweetAleart/SweetAleart";
 export const ProductDetalis = () => {
   const id = useParams().id;
   const [product, setProduct] = useState();
@@ -36,13 +37,21 @@ const navigate = useNavigate();
 //  add orders to fireBase and save it in localStorge
   const handleAddToCart = async (product) => {
     const userEmail = localStorage.getItem("email");
-    if (!userEmail) {
-      alert("Plese Sign in Now");
-      return navigate("/siginup");
-    }
-    const confirem = window.confirm("Are you Sure to Add This product to Cart");
-    if (!confirem) return;
-
+      if (!userEmail) {
+         const singn = await SweetAleart({
+           title: "Plese Sign in Now",
+           OK: "Sign",
+           Cancel: "Cancel",
+           icon: "warning",
+         });
+         if (singn) {
+           return navigate("/siginup");
+         } else {
+           return;
+         }
+       }
+const confrim = await SweetAleart({title:"Add Product in Cart" , OK:"OK" , Cancel:"Cancel",icon:"question"})
+if(!confrim) return;
     const existing = orders.find((item) => item.id === product.id);
     if (existing) {
       alert("product aleardy token");
